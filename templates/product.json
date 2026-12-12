@@ -513,6 +513,7 @@
                     },
                     "accordion_row_WyAjHK": {
                       "type": "_accordion-row",
+                      "disabled": true,
                       "settings": {
                         "heading": "INGREDIENTS",
                         "open_by_default": false,
@@ -552,6 +553,7 @@
                     },
                     "accordion_row_xktep7": {
                       "type": "_accordion-row",
+                      "disabled": true,
                       "settings": {
                         "heading": "IMPORTANT INFORMATION",
                         "open_by_default": false,
@@ -594,7 +596,7 @@
                       "name": "t:names.accordion_row",
                       "settings": {
                         "heading": "Cancellation Policy",
-                        "open_by_default": false,
+                        "open_by_default": true,
                         "icon": "none",
                         "width": 20
                       },
@@ -602,7 +604,7 @@
                         "text_Yjg4Qb": {
                           "type": "text",
                           "settings": {
-                            "text": "<ul><li>Up to 72 hours prior to pick up, we are sorry we are <strong>unable to refund, exchange, or cancel</strong> your order because it’s already in process.</li><li>Between 4-7 days, we will offer you an <strong>in-store credit</strong> for the value of your order</li><li>With 8 days and beyond, a <strong>full refund</strong> will be issued at our earliest convenience, and we hope to see you again soon!</li></ul>",
+                            "text": "<p>We require all order changes or cancellation requests to be submitted within 24 hours of placing your order. All requests are subject to availability and approval.<br/><br/>Please contact us at <a href=\"mailto:Deena@deenasdessertstudio.com\" title=\"mailto:Deena@deenasdessertstudio.com\">Deena@deenasdessertstudio.com</a> for any changes or cancellation requests.</p>",
                             "width": "100%",
                             "max_width": "normal",
                             "alignment": "left",
