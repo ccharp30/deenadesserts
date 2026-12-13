@@ -6,7 +6,8 @@
  * or related systems. Please exercise caution as any changes
  * made to this file may be overwritten.
  * ------------------------------------------------------------
- */{
+ */
+{
   "sections": {
     "cart-section": {
       "type": "main-cart",
@@ -53,6 +54,15 @@
             "border_radius": 4
           },
           "blocks": {}
+        },
+        "text_pickup_delivery": {
+          "type": "text",
+          "settings": {
+            "text": "<h3>Pickup</h3><p>Please email us for more information about available pickup locations and scheduling.</p><h3>Shipping and Delivery</h3><p>Due to the perishable nature of our cheesecakes, shipping and delivery arrangements are handled with care to maintain product quality and freshness. Please contact us by email before placing your order to confirm shipping availability, delivery options, and associated costs. We recommend arranging delivery in advance to ensure your order arrives in time for your special occasion.</p>",
+            "width": "100%",
+            "max_width": "normal",
+            "alignment": "left"
+          }
         }
       },
       "settings": {
@@ -60,7 +70,10 @@
         "background_color": "{{ settings.color_palette.background }}",
         "padding-block-start": 48,
         "padding-block-end": 48
-      }
+      },
+      "block_order": [
+        "text_pickup_delivery"
+      ]
     },
     "product_list_eKPP9j": {
       "type": "product-list",
