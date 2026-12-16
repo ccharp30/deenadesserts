@@ -1,0 +1,13 @@
+{%- comment -%}
+  Placeholder product images (file name contains "photo-coming-soon", e.g. the store logo used until a real photo arrives):
+  show the whole image with padding instead of cropping it, and grey it out.
+{%- endcomment -%}
+<style>
+  img[src*='photo-coming-soon'] {
+    object-fit: contain !important;
+    padding: 18%;
+    box-sizing: border-box;
+    filter: grayscale(1);
+    opacity: 0.4;
+  }
+</style>
