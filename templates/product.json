@@ -444,7 +444,7 @@
                         "text_CwjRUM": {
                           "type": "text",
                           "settings": {
-                            "text": "<p>Please <a href=\"mailto:Deena@deenasdessertstudio.com\" title=\"mailto:Deena@deenasdessertstudio.com\">email us</a> for more information about available pickup&nbsp;locations and scheduling.</p>",
+                            "text": "<p>Pick up your order at our studio: 6807 Finnerty Sideroad, Caledon, ON L7K 1E1. Please place orders 1 week in advance, and we'll email you when your dessert is ready.</p>",
                             "width": "100%",
                             "max_width": "normal",
                             "alignment": "left",
@@ -484,7 +484,7 @@
                         "text_e6TFK6": {
                           "type": "text",
                           "settings": {
-                            "text": "<p>Due to the perishable nature of our cheesecakes, shipping and delivery arrangements are handled with care to maintain product quality and freshness. Please <a href=\"mailto:Deena@deenasdessertstudio.com\" title=\"mailto:Deena@deenasdessertstudio.com\">contact us by email </a>before placing your order to confirm shipping availability, delivery options, and associated costs. We recommend arranging delivery in advance to ensure your order arrives in time for your special occasion.</p>",
+                            "text": "<p>Shipping is coming soon. Local delivery is available to Toronto, Orangeville and Caledon East on orders of $40 or more. Delivery fees vary by area, and we'll discuss yours with you. <a href=\"mailto:Deena@deenasdessertstudio.com\" title=\"mailto:Deena@deenasdessertstudio.com\">Email us</a> to arrange delivery.</p>",
                             "width": "100%",
                             "max_width": "normal",
                             "alignment": "left",
