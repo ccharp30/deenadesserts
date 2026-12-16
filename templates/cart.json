@@ -15,7 +15,7 @@
         "text_pickup_delivery": {
           "type": "text",
           "settings": {
-            "text": "<h3><br/>Pickup</h3><p>Pick up your order at our studio: 6807 Finnerty Sideroad, Caledon, ON L7K 1E1. Please place orders 1 week in advance, and we'll email you when your dessert is ready.</p><h3>Shipping and Delivery</h3><p>Shipping is coming soon. Local delivery is available to Toronto, Orangeville and Caledon East on orders of $40 or more. Delivery fees vary by area, and we'll discuss yours with you. <a href=\"mailto:Deena@deenasdessertstudio.com\" title=\"mailto:Deena@deenasdessertstudio.com\">Email us</a> to arrange delivery.</p>",
+            "text": "<h3><br/>Pickup</h3><p>Pick up your order at our studio in Caledon, ON. Please place orders 1 week in advance, and we'll email you when your dessert is ready.</p><h3>Shipping and Delivery</h3><p>Shipping is coming soon. Local delivery is available to Toronto, Orangeville and Caledon East on orders of $40 or more. Delivery fees vary by area, and we'll discuss yours with you. <a href=\"mailto:Deena@deenasdessertstudio.com\" title=\"mailto:Deena@deenasdessertstudio.com\">Email us</a> to arrange delivery.</p>",
             "width": "100%",
             "max_width": "normal",
             "alignment": "left",
