@@ -113,7 +113,7 @@
         "section_height_custom": 50,
         "background_color": "{{ settings.color_palette.background }}",
         "toggle_overlay": true,
-        "overlay_color": "#0000003D",
+        "overlay_color": "#0000003d",
         "overlay_style": "solid",
         "gradient_direction": "to bottom",
         "blurred_reflection": false,
@@ -181,7 +181,7 @@
               "type": "text",
               "name": "t:names.heading",
               "settings": {
-                "text": "<h2><strong>Some of our Favourites</strong></h2>",
+                "text": "<h2><strong>Christmas Menu</strong></h2>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
